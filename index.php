@@ -124,7 +124,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <form method="POST">
                 <input type="hidden" name="accion" value="login">
                 <label>Usuario</label>
-                <input type="text" name="usuario" placeholder="Ej. timtumi" required>
+                <input type="text" name="usuario" placeholder="Ej. paultumi" required>
 
                 <label>Código Authenticator</label>
                 <input class="otp" type="text" name="codigo" maxlength="6" pattern="\d{6}" placeholder="000000" required>
@@ -140,10 +140,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <form method="POST">
                 <input type="hidden" name="accion" value="registro">
                 <label>Tu Nombre</label>
-                <input type="text" name="nombre" placeholder="Ej. Timoteo Tumipamba" required>
+                <input type="text" name="nombre" placeholder="Ej. Paul Tumipamba" required>
 
                 <label>Elige un Usuario</label>
-                <input type="text" name="usuario" placeholder="Ej. timtumi" required>
+                <input type="text" name="usuario" placeholder="Ej. paultumi" required>
 
                 <button type="submit" class="btn-neon">Generar QR de Vinculación</button>
             </form>
